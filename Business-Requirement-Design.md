@@ -1,0 +1,3 @@
+- Analisis Permasalahan
+- User Requirements
+- Requirements Gathering
